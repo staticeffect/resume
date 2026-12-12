@@ -98,7 +98,7 @@ Senior Cyber Security Engineer with 12+ years of experience in penetration testi
 
 ## Speaking Engagements
 
-Secure360 (2016) · NOLACon (2016, 2018) · La Lethal (2017) · DEF CON Skytalks (2018, 2019)
+Secure360 (2016) · NOLACon (2016, 2018, 2019) · La Lethal (2017) · DEF CON Skytalks (2018, 2019)
 
 ## Education
 
